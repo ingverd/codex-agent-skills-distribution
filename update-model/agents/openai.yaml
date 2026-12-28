@@ -1,0 +1,4 @@
+interface:
+  display_name: "Обновить модель"
+  short_description: "Обновить модель Codex, координаторов и сабагентов"
+  default_prompt: "$update-model Обнови модель Codex по умолчанию до новой стабильной версии выбранного семейства."
